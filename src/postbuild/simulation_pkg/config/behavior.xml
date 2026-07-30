@@ -1,0 +1,40 @@
+<!--
+  Optimized Behavior Tree for robust navigation with efficient recovery.
+  - Replans at 1 Hz.
+  - Adds smarter recovery: clears costmaps, spins, waits, and backs up.
+  - Uses Fallback for recovery to try multiple actions.
+-->
+<root main_tree_to_execute="MainTree">
+  <BehaviorTree ID="MainTree">
+    <RecoveryNode number_of_retries="6" name="NavigateRecovery">
+      <PipelineSequence name="NavigateWithReplanning">
+        <RateController hz="10.0">
+          <RecoveryNode number_of_retries="1" name="ComputePathToPose">
+            <ComputePathToPose goal="{goal}" path="{path}" planner_id="GridBased"/>
+            <ClearEntireCostmap service_name="global_costmap/clear_entirely_global_costmap"/>
+          </RecoveryNode>
+        </RateController>
+        <RecoveryNode number_of_retries="1" name="FollowPath">
+          <FollowPath path="{path}" controller_id="FollowPath"/>
+          <ClearEntireCostmap service_name="local_costmap/clear_entirely_local_costmap"/>
+        </RecoveryNode>
+      </PipelineSequence>
+      <Fallback name="RecoveryActions">
+        <SequenceStar name="ClearLocalCostmap">
+          <ClearEntireCostmap service_name="local_costmap/clear_entirely_local_costmap"/>
+        </SequenceStar>
+        <SequenceStar name="ClearGlobalCostmap">
+          <ClearEntireCostmap service_name="global_costmap/clear_entirely_global_costmap"/>
+        </SequenceStar>
+        <SequenceStar name="SpinAndWait">
+          <Spin spin_dist="1.57"/> <!-- 90 degree spin for better obstacle escape -->
+          <Wait wait_duration="1"/>
+        </SequenceStar>
+        <SequenceStar name="BackupAndWait">
+          <BackUp backup_dist="0.15" backup_speed="0.05"/>
+          <Wait wait_duration="1"/>
+        </SequenceStar>
+      </Fallback>
+    </RecoveryNode>
+  </BehaviorTree>
+</root>

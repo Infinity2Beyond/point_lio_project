@@ -1,0 +1,10 @@
+# Bỏ qua các thư mục biên dịch của ROS 2
+build/
+install/
+log/
+
+# Bỏ qua các file tạm của Dev Container / VS Code
+.vscode/
+*.swp
+*~
+.devcontainer/

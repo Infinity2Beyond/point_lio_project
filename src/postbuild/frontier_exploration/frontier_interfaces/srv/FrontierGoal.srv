@@ -1,0 +1,6 @@
+# Request
+int8 goal_rank
+---
+# Response
+bool success
+geometry_msgs/PoseStamped goal_pose

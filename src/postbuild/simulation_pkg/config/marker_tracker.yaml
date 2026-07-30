@@ -1,0 +1,17 @@
+/markers_tracker:
+  ros__parameters:
+    data_association_threshold: 0.2
+    min_measurements: 5
+    qos_overrides:
+      /parameter_events:
+        publisher:
+          depth: 1000
+          durability: volatile
+          history: keep_last
+          reliability: reliable
+    target_frame: map
+    track_unknown_markers: false
+    publish_detected_X_type: false
+    publish_detected_X_type_viz: true
+    use_sim_time: true
+

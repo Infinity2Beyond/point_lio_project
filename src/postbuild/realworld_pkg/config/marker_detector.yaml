@@ -1,0 +1,37 @@
+/pattern_finder:
+  ros__parameters:
+    O_type_length: 0.1
+    T_type_horizontal_length: 0.13
+    T_type_vertical_length: 0.195
+    X_type_length: 0.15
+    cluster_max_length: 0.25
+    cluster_max_size: 200
+    cluster_min_size: 30
+    cluster_tolerance: 0.05
+    enable_filter_by_cluster_size: true
+    enable_filter_by_intensity: true
+    enable_filter_by_length: true
+    enable_get_marker: true
+    marker_type_tolerance: 0.02
+    max_cache_age_ms: 200
+    max_intensity: 255
+    min_intensity: 155
+    plane_seg_distance_threshold: 0.01
+    process_interval: 50
+    qos_overrides:
+      /clock:
+        subscription:
+          depth: 1
+          durability: volatile
+          history: keep_last
+          reliability: best_effort
+      /parameter_events:
+        publisher:
+          depth: 1000
+          durability: volatile
+          history: keep_last
+          reliability: reliable
+    target_frame: base_link
+    topic_name: /livox/lidar
+    use_sim_time: false
+

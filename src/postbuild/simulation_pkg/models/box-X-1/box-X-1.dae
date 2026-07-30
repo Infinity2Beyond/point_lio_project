@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="utf-8"?>
+<COLLADA xmlns="http://www.collada.org/2005/11/COLLADASchema" version="1.4.1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <asset>
+    <contributor>
+      <author>Blender User</author>
+      <authoring_tool>Blender 4.5.3 LTS commit date:2025-09-08, commit time:12:46, hash:67807e1800cc</authoring_tool>
+    </contributor>
+    <created>2025-10-28T14:16:20</created>
+    <modified>2025-10-28T14:16:20</modified>
+    <unit name="meter" meter="1"/>
+    <up_axis>Z_UP</up_axis>
+  </asset>
+  <library_cameras>
+    <camera id="Camera-camera" name="Camera">
+      <optics>
+        <technique_common>
+          <perspective>
+            <xfov sid="xfov">39.59775</xfov>
+            <aspect_ratio>1.777778</aspect_ratio>
+            <znear sid="znear">0.1</znear>
+            <zfar sid="zfar">100</zfar>
+          </perspective>
+        </technique_common>
+      </optics>
+      <extra>
+        <technique profile="blender">
+          <shiftx sid="shiftx" type="float">0</shiftx>
+          <shifty sid="shifty" type="float">0</shifty>
+          <dof_distance sid="dof_distance" type="float">10</dof_distance>
+        </technique>
+      </extra>
+    </camera>
+  </library_cameras>
+  <library_lights>
+    <light id="Light-light" name="Light">
+      <technique_common>
+        <point>
+          <color sid="color">1000 1000 1000</color>
+          <constant_attenuation>1</constant_attenuation>
+          <linear_attenuation>0</linear_attenuation>
+          <quadratic_attenuation>0</quadratic_attenuation>
+        </point>
+      </technique_common>
+      <extra>
+        <technique profile="blender">
+          <type sid="type" type="int">0</type>
+          <flag sid="flag" type="int">0</flag>
+          <mode sid="mode" type="int">2097153</mode>
+          <red sid="red" type="float">1</red>
+          <green sid="green" type="float">1</green>
+          <blue sid="blue" type="float">1</blue>
+          <energy sid="blender_energy" type="float">1000</energy>
+          <spotsize sid="spotsize" type="float">75</spotsize>
+          <spotblend sid="spotblend" type="float">0.15</spotblend>
+          <clipsta sid="clipsta" type="float">0.04999995</clipsta>
+          <clipend sid="clipend" type="float">40</clipend>
+          <radius sid="radius" type="float">0.1</radius>
+          <area_shape sid="area_shape" type="int">1</area_shape>
+          <area_size sid="area_size" type="float">0.1</area_size>
+          <area_sizey sid="area_sizey" type="float">0.1</area_sizey>
+          <area_sizez sid="area_sizez" type="float">1</area_sizez>
+        </technique>
+      </extra>
+    </light>
+  </library_lights>
+  <library_effects>
+    <effect id="Material-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <color sid="diffuse">0.1 0.08231363 0.003287184 1</color>
+            </diffuse>
+            <index_of_refraction>
+              <float sid="ior">1.45</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+    <effect id="Material_001-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <diffuse>
+              <color sid="diffuse">1 1 1 1</color>
+            </diffuse>
+            <index_of_refraction>
+              <float sid="ior">1.5</float>
+            </index_of_refraction>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+  </library_effects>
+  <library_images/>
+  <library_materials>
+    <material id="Material-material" name="Material">
+      <instance_effect url="#Material-effect"/>
+    </material>
+    <material id="Material_001-material" name="Material.001">
+      <instance_effect url="#Material_001-effect"/>
+    </material>
+  </library_materials>
+  <library_geometries>
+    <geometry id="Cube-mesh" name="Cube">
+      <mesh>
+        <source id="Cube-mesh-positions">
+          <float_array id="Cube-mesh-positions-array" count="84">0.07499998 0.07499998 0.07499998 0.07499998 0.07499998 -0.07499998 0.07499998 -0.07499998 0.07499998 0.07499998 -0.07499998 -0.07499998 -0.07499998 0.07499998 0.07499998 -0.07499998 0.07499998 -0.07499998 -0.07499998 -0.07499998 0.07499998 -0.07499998 -0.07499998 -0.07499998 0.07499998 0.07499998 0.03749996 0.07499998 -0.07499998 0.03749996 0.07499998 0.07499998 -0.03749996 0.07499998 -0.07499998 -0.03749996 0.07499998 0 0.03749996 0.07499998 0 -0.03749996 0.07499998 -0.03749996 0.07499998 0.07499998 -0.03749996 0 0.07499998 -0.03749996 -0.07499998 0.07499998 0.03749996 -0.07499998 0.07499998 0.03749996 0.07499998 0.07499998 0.03749996 0 0.07499998 -0.05624997 -0.01874995 0.07499998 0.05624997 0.01874995 0.07499998 0.02062499 0.05812495 0.07499998 0.05624997 -0.01874995 0.07499998 -0.05624997 0.01874995 0.07499998 0.01687496 -0.05437499 0.07499998 -0.01687496 -0.05437499 0.07499998 -0.02062499 0.05812495</float_array>
+          <technique_common>
+            <accessor source="#Cube-mesh-positions-array" count="28" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="Cube-mesh-normals">
+          <float_array id="Cube-mesh-normals-array" count="156">0 -1 0 -1 0 0 0 1 0 1 0 0 1 0 0 0 0 1 0 0 -1 1 0 0 1 0 0 1 0 0 0 -1 0 0 -1 0 0 -1 0 -1 0 0 0 1 0 0 1 0 0 1 0 1 0 0 1 0 0 1 0 0 1 0 0 0 0 1 0 0 1 0 0 1 0 0 -1 0 0 -1 0 0 -1 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0 1 0 0</float_array>
+          <technique_common>
+            <accessor source="#Cube-mesh-normals-array" count="52" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="Cube-mesh-map-0">
+          <float_array id="Cube-mesh-map-0-array" count="312">0.4375 0.75 0.5625 0.75 0.625 1 0.375 0.25 0.625 0 0.625 0.25 0.5625 0.5 0.4375 0.5 0.375 0.25 0.375 0.5625 0.409375 0.596875 0.409375 0.6531251 0.46875 0.71875 0.53125 0.71875 0.4375 0.75 0.625 0.6875 0.625 0.5625 0.875 0.5 0.375 0.5625 0.375 0.6875 0.125 0.75 0.46875 0.53125 0.5625 0.5 0.53125 0.53125 0.625 0.5625 0.625 0.6875 0.596875 0.659375 0.5 0.6875 0.46875 0.71875 0.409375 0.6531251 0.5625 0.75 0.625 0.75 0.625 1 0.625 1 0.375 1 0.4375 0.75 0.375 1 0.375 0.75 0.4375 0.75 0.375 0.25 0.375 0 0.625 0 0.375 0.25 0.625 0.25 0.5625 0.5 0.625 0.25 0.625 0.5 0.5625 0.5 0.4375 0.5 0.375 0.5 0.375 0.25 0.409375 0.6531251 0.375 0.6875 0.375 0.5625 0.409375 0.596875 0.4375 0.625 0.409375 0.6531251 0.46875 0.71875 0.5 0.6875 0.53125 0.71875 0.53125 0.71875 0.5625 0.75 0.4375 0.75 0.875 0.5 0.875 0.75 0.625 0.6875 0.875 0.75 0.625 0.75 0.625 0.6875 0.625 0.5625 0.625 0.5 0.875 0.5 0.375 0.6875 0.375 0.75 0.125 0.75 0.125 0.75 0.125 0.5 0.375 0.5625 0.125 0.5 0.375 0.5 0.375 0.5625 0.46875 0.53125 0.4375 0.5 0.5625 0.5 0.53125 0.53125 0.5 0.5625 0.46875 0.53125 0.596875 0.659375 0.5625 0.625 0.596875 0.5906251 0.596875 0.5906251 0.625 0.5625 0.596875 0.659375 0.53125 0.53125 0.5625 0.5 0.596875 0.5906251 0.5625 0.5 0.625 0.5 0.625 0.5625 0.596875 0.5906251 0.5625 0.5 0.625 0.5625 0.596875 0.5906251 0.5625 0.625 0.53125 0.53125 0.53125 0.53125 0.5625 0.625 0.5 0.5625 0.375 0.5 0.4375 0.5 0.375 0.5625 0.4375 0.5 0.46875 0.53125 0.375 0.5625 0.46875 0.53125 0.5 0.5625 0.409375 0.596875 0.409375 0.596875 0.5 0.5625 0.4375 0.625 0.409375 0.596875 0.375 0.5625 0.46875 0.53125 0.5 0.5625 0.5625 0.625 0.4375 0.625 0.596875 0.659375 0.625 0.6875 0.5625 0.75 0.625 0.6875 0.625 0.75 0.5625 0.75 0.5625 0.625 0.596875 0.659375 0.53125 0.71875 0.4375 0.625 0.5625 0.625 0.5 0.6875 0.5 0.6875 0.5625 0.625 0.53125 0.71875 0.596875 0.659375 0.5625 0.75 0.53125 0.71875 0.409375 0.6531251 0.4375 0.625 0.5 0.6875 0.375 0.75 0.375 0.6875 0.4375 0.75 0.375 0.6875 0.409375 0.6531251 0.46875 0.71875 0.46875 0.71875 0.4375 0.75 0.375 0.6875</float_array>
+          <technique_common>
+            <accessor source="#Cube-mesh-map-0-array" count="156" stride="2">
+              <param name="S" type="float"/>
+              <param name="T" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="Cube-mesh-vertices">
+          <input semantic="POSITION" source="#Cube-mesh-positions"/>
+        </vertices>
+        <triangles material="Material-material" count="30">
+          <input semantic="VERTEX" source="#Cube-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#Cube-mesh-normals" offset="1"/>
+          <input semantic="TEXCOORD" source="#Cube-mesh-map-0" offset="2" set="0"/>
+          <p>11 0 0 9 0 1 6 0 2 5 1 3 6 1 4 4 1 5 8 2 6 10 2 7 5 2 8 17 3 9 25 3 10 26 3 11 20 4 12 24 4 13 11 4 14 14 5 15 18 5 16 4 5 17 17 6 18 16 6 19 7 6 20 23 7 21 8 7 22 21 7 23 18 8 24 14 8 25 27 8 26 9 10 30 2 10 31 6 10 32 6 11 33 7 11 34 11 11 35 7 12 36 3 12 37 11 12 38 5 13 39 7 13 40 6 13 41 5 14 42 4 14 43 8 14 44 4 15 45 0 15 46 8 15 47 10 16 48 1 16 49 5 16 50 26 17 51 16 17 52 17 17 53 25 18 54 13 18 55 26 18 56 20 19 57 15 19 58 24 19 59 24 20 60 9 20 61 11 20 62 4 21 63 6 21 64 14 21 65 6 22 66 2 22 67 14 22 68 18 23 69 0 23 70 4 23 71 16 24 72 3 24 73 7 24 74 7 25 75 5 25 76 17 25 77 5 26 78 1 26 79 17 26 80 23 27 81 10 27 82 8 27 83 21 28 84 19 28 85 23 28 86 27 29 87 12 29 88 22 29 89 22 30 90 18 30 91 27 30 92</p>
+        </triangles>
+        <triangles material="Material_001-material" count="22">
+          <input semantic="VERTEX" source="#Cube-mesh-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#Cube-mesh-normals" offset="1"/>
+          <input semantic="TEXCOORD" source="#Cube-mesh-map-0" offset="2" set="0"/>
+          <p>15 9 27 20 9 28 26 9 29 21 31 93 8 31 94 22 31 95 8 32 96 0 32 97 18 32 98 22 33 99 8 33 100 18 33 101 22 34 102 12 34 103 21 34 104 21 35 105 12 35 106 19 35 107 1 36 108 10 36 109 17 36 110 10 37 111 23 37 112 17 37 113 23 38 114 19 38 115 25 38 116 25 39 117 19 39 118 13 39 119 25 40 120 17 40 121 23 40 122 19 41 123 12 41 124 13 41 125 27 42 126 14 42 127 9 42 128 14 43 129 2 43 130 9 43 131 12 44 132 27 44 133 24 44 134 13 45 135 12 45 136 15 45 137 15 46 138 12 46 139 24 46 140 27 47 141 9 47 142 24 47 143 26 48 144 13 48 145 15 48 146 3 49 147 16 49 148 11 49 149 16 50 150 26 50 151 20 50 152 20 51 153 11 51 154 16 51 155</p>
+        </triangles>
+      </mesh>
+    </geometry>
+  </library_geometries>
+  <library_visual_scenes>
+    <visual_scene id="Scene" name="Scene">
+      <node id="Camera" name="Camera" type="NODE">
+        <matrix sid="transform">0.6859207 -0.3240135 0.6515582 7.358891 0.7276763 0.3054208 -0.6141704 -6.925791 0 0.8953956 0.4452714 4.958309 0 0 0 1</matrix>
+        <instance_camera url="#Camera-camera"/>
+      </node>
+      <node id="Light" name="Light" type="NODE">
+        <matrix sid="transform">-0.2908646 -0.7711008 0.5663932 4.076245 0.9551712 -0.1998834 0.2183912 1.005454 -0.05518906 0.6045247 0.7946723 5.903862 0 0 0 1</matrix>
+        <instance_light url="#Light-light"/>
+      </node>
+      <node id="Cube" name="Cube" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <instance_geometry url="#Cube-mesh" name="Cube">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="Material-material" target="#Material-material">
+                <bind_vertex_input semantic="UVMap" input_semantic="TEXCOORD" input_set="0"/>
+              </instance_material>
+              <instance_material symbol="Material_001-material" target="#Material_001-material">
+                <bind_vertex_input semantic="UVMap" input_semantic="TEXCOORD" input_set="0"/>
+              </instance_material>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+    </visual_scene>
+  </library_visual_scenes>
+  <scene>
+    <instance_visual_scene url="#Scene"/>
+  </scene>
+</COLLADA>

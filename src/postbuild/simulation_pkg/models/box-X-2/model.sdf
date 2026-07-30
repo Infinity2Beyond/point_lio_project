@@ -1,0 +1,33 @@
+<?xml version="1.6" ?>
+<sdf version="1.6">
+  <model name="box-X-2">
+    <static>false</static>
+    <link name="link">
+      <pose>0 0 0 0 0 0</pose>
+      <collision name="collision">
+        <geometry>
+          <box>
+            <size>0.15 0.15 0.3</size>
+          </box>
+        </geometry>
+        <surface>
+          <contact>
+            <ode/>
+          </contact>
+          <bounce/>
+          <friction>
+            <ode/>
+          </friction>
+        </surface>
+      </collision>
+      <visual name="visual">
+        <geometry>
+            <mesh>
+                <uri>model://simulation_pkg/models/box-X-2/box-X-2.dae</uri>
+                <scale>1 1 1</scale>
+            </mesh>
+        </geometry>
+      </visual>
+    </link>
+  </model>
+</sdf>
